@@ -3918,7 +3918,7 @@ __metadata:
     "@types/color": "npm:^4.2.0"
     color: "npm:^4.2.3"
     eslint: "npm:9.13.0"
-    postcss: "npm:^8.4.47"
+    postcss: "npm:^8.5.10"
     postcss-import: "npm:^16.1.1"
     postcss-nested: "npm:^7.0.2"
     react: "npm:^18.3.1"
@@ -14585,7 +14585,7 @@ __metadata:
     child_process: "npm:^1.0.2"
     eslint: "npm:9.13.0"
     fast-glob: "npm:^3.3.2"
-    postcss: "npm:^8.4.47"
+    postcss: "npm:^8.5.10"
     postcss-import: "npm:^16.1.1"
     postcss-nested: "npm:^7.0.2"
     prettier: "npm:^3.3.3"
@@ -16109,6 +16109,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"nanoid@npm:^3.3.11":
+  version: 3.3.12
+  resolution: "nanoid@npm:3.3.12"
+  bin:
+    nanoid: bin/nanoid.cjs
+  checksum: 10/6eec280694e2088d18fb802b1e3bfc4578e27b665b7ecfbe36c7356612fea2f814277056e671e2a1529dff551588a652efdc0bfa39f8a3185bc2247be311872e
+  languageName: node
+  linkType: hard
+
 "nanoid@npm:^3.3.6, nanoid@npm:^3.3.7, nanoid@npm:^3.3.8":
   version: 3.3.8
   resolution: "nanoid@npm:3.3.8"
@@ -17450,7 +17459,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.4.47, postcss@npm:^8.5.3":
+"postcss@npm:^8.5.10":
+  version: 8.5.10
+  resolution: "postcss@npm:8.5.10"
+  dependencies:
+    nanoid: "npm:^3.3.11"
+    picocolors: "npm:^1.1.1"
+    source-map-js: "npm:^1.2.1"
+  checksum: 10/7eac6169e535b63c8412e94d4f6047fc23efa3e9dde804b541940043c831b25f1cd867d83cd2c4371ad2450c8abcb42c208aa25668c1f0f3650d7f72faf711a8
+  languageName: node
+  linkType: hard
+
+"postcss@npm:^8.5.3":
   version: 8.5.3
   resolution: "postcss@npm:8.5.3"
   dependencies:
